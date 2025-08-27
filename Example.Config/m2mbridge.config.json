@@ -1,0 +1,331 @@
+{
+    "isLoggerEnabled": false,
+    "mqtt":
+    {
+        "host": "192.168.10.20",
+        "port": 1883,
+        "username": "modbus",
+        "password": "password",
+        "clientId": "modbus2",
+        "onDisconnectTopic": "m2mgateway/status"
+    },
+
+    "modbus":
+    [
+        {
+            "name": "floor1",
+            "device": "/dev/ttyUSB1",
+            "baudrate": 9600,
+            "bits": 8,
+            "parity": "N",
+            "stopbits": 1
+        },
+        {
+            "name": "floor2",
+            "device": "/dev/ttyUSB0",
+            "baudrate": 9600,
+            "bits": 8,
+            "parity": "N",
+            "stopbits": 1,
+            "responseTimeoutMultiplier": 70,
+            "deadTimeMilliseconds": 40,
+            "toModbus":
+            [
+                {
+                    "listenTopic": "relay_f02_01/set",
+                    "mapping":
+                    {
+                        "on": "11 05 00 10 FF 00",
+                        "off": "11 05 00 10 00 00"
+                    }
+                },
+                {
+                    "listenTopic": "relay_f02_02/set",
+                    "mapping":
+                    {
+                        "on": "11 05 00 11 FF 00",
+                        "off": "11 05 00 11 00 00"
+                    }
+                },
+                {
+                    "listenTopic": "relay_f02_03/set",
+                    "mapping":
+                    {
+                        "on": "11 05 00 12 FF 00",
+                        "off": "11 05 00 12 00 00"
+                    }
+                },
+                {
+                    "listenTopic": "relay_f02_04/set",
+                    "mapping":
+                    {
+                        "on": "11 05 00 13 FF 00",
+                        "off": "11 05 00 13 00 00"
+                    }
+                },
+
+                {
+                    "listenTopic": "relay_f02_05/set",
+                    "mapping":
+                    {
+                        "on": "12 05 00 10 FF 00",
+                        "off": "12 05 00 10 00 00"
+                    }
+                },
+                {
+                    "listenTopic": "relay_f02_06/set",
+                    "mapping":
+                    {
+                        "on": "12 05 00 11 FF 00",
+                        "off": "12 05 00 11 00 00"
+                    }
+                },
+                {
+                    "listenTopic": "relay_f02_07/set",
+                    "mapping":
+                    {
+                        "on": "12 05 00 12 FF 00",
+                        "off": "12 05 00 12 00 00"
+                    }
+                },
+                {
+                    "listenTopic": "relay_f02_08/set",
+                    "mapping":
+                    {
+                        "on": "12 05 00 13 FF 00",
+                        "off": "12 05 00 13 00 00"
+                    }
+                },
+
+                {
+                    "listenTopic": "relay_f02_09/set",
+                    "mapping":
+                    {
+                        "on": "16 05 00 00 FF 00",
+                        "off": "16 05 00 00 00 00"
+                    }
+                },
+                {
+                    "listenTopic": "relay_f02_10/set",
+                    "mapping":
+                    {
+                        "on": "16 05 00 01 FF 00",
+                        "off": "16 05 00 01 00 00"
+                    }
+                },
+                {
+                    "listenTopic": "relay_f02_11/set",
+                    "mapping":
+                    {
+                        "on": "16 05 00 02 FF 00",
+                        "off": "16 05 00 02 00 00"
+                    }
+                },
+                {
+                    "listenTopic": "relay_f02_12/set",
+                    "mapping":
+                    {
+                        "on": "16 05 00 03 FF 00",
+                        "off": "16 05 00 03 00 00"
+                    }
+                }
+            ],
+
+            "fromModbus":
+            [
+                {
+                    "pollIntervalMs": 100,
+                    "command": "12 02 00 20 00 04",
+                    "expectedReply": "12 02 01 XX",
+                    "mappingType": "bitmap",
+                    "bitmap":
+                    {
+                        "0":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_01/state"
+                        },
+                        "1":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_02/state"
+                        },
+                        "2":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_03/state"
+                        },
+                        "3":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_04/state"
+                        }
+                    }
+                },
+                {
+                    "pollIntervalMs": 100,
+                    "command": "16 02 00 00 00 08",
+                    "expectedReply": "16 02 01 XX",
+                    "mappingType": "bitmap",
+                    "bitmap":
+                    {
+                        "0":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_05/state"
+                        },
+                        "1":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_06/state"
+                        },
+                        "2":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_07/state"
+                        },
+                        "3":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_08/state"
+                        },
+                        "4":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_09/state"
+                        },
+                        "5":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_10/state"
+                        },
+                        "6":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_11/state"
+                        },
+                        "7":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "switch_f02_12/state"
+                        }
+                    }
+                },
+                {
+                    "pollIntervalMs": 1400,
+                    "command": "11 01 00 10 00 04",
+                    "expectedReply": "11 01 01 XX",
+                    "mappingType": "bitmap",
+                    "updatesOnly": false,
+                    "bitmap":
+                    {
+                        "0":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_01/state"
+                        },
+                        "1":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_02/state"
+                        },
+                        "2":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_03/state"
+                        },
+                        "3":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_04/state"
+                        }
+                    }
+                },
+                {
+                    "pollIntervalMs": 1500,
+                    "command": "12 01 00 10 00 04",
+                    "expectedReply": "12 01 01 XX",
+                    "mappingType": "bitmap",
+                    "updatesOnly": false,
+                    "bitmap":
+                    {
+                        "0":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_05/state"
+                        },
+                        "1":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_06/state"
+                        },
+                        "2":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_07/state"
+                        },
+                        "3":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_08/state"
+                        }
+                    }
+                },
+                {
+                    "pollIntervalMs": 1600,
+                    "command": "16 01 00 00 00 04",
+                    "expectedReply": "16 01 01 XX",
+                    "mappingType": "bitmap",
+                    "updatesOnly": false,
+                    "bitmap":
+                    {
+                        "0":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_09/state"
+                        },
+                        "1":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_10/state"
+                        },
+                        "2":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_11/state"
+                        },
+                        "3":
+                        {
+                            "zero": "off",
+                            "one": "on",
+                            "toTopic": "relay_f02_12/state"
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}
