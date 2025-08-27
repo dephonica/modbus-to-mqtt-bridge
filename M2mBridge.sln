@@ -1,0 +1,65 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33205.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "M2mBridge", "M2mBridge.csproj", "{A2E4950B-6541-404A-B16E-21CCBEE9EF80}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "despThreading", "..\..\despCore\despThreading\despThreading.csproj", "{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "despLogging", "..\..\despCore\despLogging\despLogging.csproj", "{D25608B5-DF0A-46E6-826A-D30EEE6B2411}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|ARM32 = Debug|ARM32
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|ARM32 = Release|ARM32
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Debug|ARM32.ActiveCfg = Debug|Any CPU
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Debug|ARM32.Build.0 = Debug|Any CPU
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Debug|x64.Build.0 = Debug|Any CPU
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Release|ARM32.ActiveCfg = Release|Any CPU
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Release|ARM32.Build.0 = Release|Any CPU
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Release|x64.ActiveCfg = Release|Any CPU
+		{A2E4950B-6541-404A-B16E-21CCBEE9EF80}.Release|x64.Build.0 = Release|Any CPU
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Debug|ARM32.ActiveCfg = Debug|ARM32
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Debug|ARM32.Build.0 = Debug|ARM32
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Debug|x64.ActiveCfg = Debug|x64
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Debug|x64.Build.0 = Debug|x64
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Release|ARM32.ActiveCfg = Release|ARM32
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Release|ARM32.Build.0 = Release|ARM32
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Release|x64.ActiveCfg = Release|x64
+		{3EB8F5FE-206D-4BD1-83C4-0293FFF744DF}.Release|x64.Build.0 = Release|x64
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Debug|ARM32.ActiveCfg = Debug|ARM32
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Debug|ARM32.Build.0 = Debug|ARM32
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Debug|x64.ActiveCfg = Debug|x64
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Debug|x64.Build.0 = Debug|x64
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Release|ARM32.ActiveCfg = Release|ARM32
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Release|ARM32.Build.0 = Release|ARM32
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Release|x64.ActiveCfg = Release|x64
+		{D25608B5-DF0A-46E6-826A-D30EEE6B2411}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E7FF1411-0E9F-401C-B4FF-608617C1FE07}
+	EndGlobalSection
+EndGlobal
